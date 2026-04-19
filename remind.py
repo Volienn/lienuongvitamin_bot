@@ -1,11 +1,11 @@
 import requests
 import os
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "NOT_SET")
-CHAT_ID = os.environ.get("CHAT_ID", "NOT_SET")
-MESSAGE = os.environ.get("MESSAGE", "💊 Nhắc nhở uống vitamin của bạn nhé! 🌿")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "NOT_SET").strip()
+CHAT_ID = os.environ.get("CHAT_ID", "NOT_SET").strip()
+MESSAGE = os.environ.get("MESSAGE", "💊 Nhắc nhở uống vitamin của bạn nhé! 🌿").strip()
 
-print(f"BOT_TOKEN starts with: {BOT_TOKEN[:10]}")
+print(f"Token length: {len(BOT_TOKEN)}")
 print(f"CHAT_ID: {CHAT_ID}")
 
 def send_message(text):
