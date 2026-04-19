@@ -3,6 +3,7 @@ import os
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN")
 CHAT_ID = os.environ.get("CHAT_ID")
+MESSAGE = os.environ.get("MESSAGE", "💊 Nhắc nhở uống vitamin của bạn nhé! 🌿")
 
 def send_message(text):
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
@@ -13,4 +14,4 @@ def send_message(text):
     })
     print(response.json())
 
-send_message("💊 <b>Nhắc nhở uống vitamin!</b>\n\nĐừng quên uống vitamin của bạn nhé 🌿")
+send_message(MESSAGE)
